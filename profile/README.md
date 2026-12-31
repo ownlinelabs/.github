@@ -10,11 +10,11 @@ Privacy-first, self-hosted tools for everyday life — built with lightweight co
 
 | App | Domain | What it does | Tech |
 |---|---|---|---|
-| **[Cashline](https://github.com/jackberrycarter/cashline)** | Money | Cash-flow register, envelope budget, optional bank sync, retirement projection, and AI Coach | Stdlib Python + single HTML |
-| **[Lifeline](https://github.com/jackberrycarter/lifeline)** | Health | Nutrition, weight, and workout tracker with label scanning and AI Coach | Stdlib Python + single HTML |
-| **[Homeline](https://github.com/jackberrycarter/homeline)** | Home | Home Assistant live-wallpaper dashboard & local private voice assistant stack | Home Assistant + Wyoming |
-| **[Streamline](https://github.com/jackberrycarter/streamline)** | Media | Self-managing Plex media autopilot, Best Of TV, holiday collections, and safe space reclaimer | Stdlib Python |
-| **[Playline](https://github.com/jackberrycarter/playline)** | Gaming | PlayStation playtime tracker, trophy face-offs, year-in-review, and squad leaderboard | Stdlib Python + single HTML |
+| **[Cashline](https://github.com/ownlinelabs/cashline)** | Money | Cash-flow register, envelope budget, optional bank sync, retirement projection, and AI Coach | Stdlib Python + single HTML |
+| **[Lifeline](https://github.com/ownlinelabs/lifeline)** | Health | Nutrition, weight, and workout tracker with label scanning and AI Coach | Stdlib Python + single HTML |
+| **[Homeline](https://github.com/ownlinelabs/homeline)** | Home | Home Assistant live-wallpaper dashboard & local private voice assistant stack | Home Assistant + Wyoming |
+| **[Streamline](https://github.com/ownlinelabs/streamline)** | Media | Self-managing Plex media autopilot, Best Of TV, holiday collections, and safe space reclaimer | Stdlib Python |
+| **[Playline](https://github.com/ownlinelabs/playline)** | Gaming | PlayStation playtime tracker, trophy face-offs, year-in-review, and squad leaderboard | Stdlib Python + single HTML |
 
 ## Suite Launcher
 
