@@ -2,6 +2,8 @@
 
 **Local-first apps you actually own.**
 
+**[Visit ownlinelabs.github.io →](https://ownlinelabs.github.io/)**
+
 Privacy-first, self-hosted tools for everyday life — built with lightweight code, zero mandatory cloud accounts, and no subscriptions. Run one or run the whole suite on your own box.
 
 ---
