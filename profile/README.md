@@ -20,7 +20,7 @@ Privacy-first, self-hosted tools for everyday life — built with lightweight co
 
 ## Suite Launcher
 
-**Ownline Home** is a single self-hosted landing page that brings all 5 apps (plus optional companion tools like Seerr, Tautulli, and Immich) together with live status checks, latency indicators, and the shared 6-theme palette (**Slate Blue**, **Midnight**, **Forest**, **Graphite Amber**, **Vice Neon**, **Daylight**).
+**[Ownline Home](https://github.com/ownlinelabs/ownline-home)** is a single self-hosted landing page that brings all 5 apps (plus optional companion tools like Seerr, Tautulli, and Immich) together with live status checks, latency indicators, and the shared 6-theme palette (**Slate Blue**, **Midnight**, **Forest**, **Graphite Amber**, **Vice Neon**, **Daylight**).
 
 ---
 
