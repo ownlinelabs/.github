@@ -31,11 +31,4 @@ Privacy-first, self-hosted tools for everyday life — built with lightweight co
 
 ---
 
-## Side Quests (Arcade)
-
-- **[Frontline](https://github.com/jackberrycarter/frontline)** — 16-bit Contra-style arcade run-and-gun playable in the browser with 2P local co-op.
-- **[Super Bud Bros.](https://github.com/jackberrycarter/super-bud-bros)** — 8-bit NES-style platformer.
-
----
-
 *Built and maintained by [@jackberrycarter](https://github.com/jackberrycarter).*
